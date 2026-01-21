@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -10,12 +10,9 @@
         margin: 0;
         overflow: hidden;
       }
-
     </style>
   </head>
   <body>
-
-
     <a-scene>
       <!-- Camera with controls -->
       <a-entity id="camera-rig" position="0 10 35">
@@ -45,31 +42,117 @@
         radius="10"
         src="texture/2k_sun.jpg"
         material="emissive: #ffaa00; emissiveIntensity: 0.8"
-        animation="property: rotation; to: 0 360 0; loop: true; dur: 30000; easing: linear">
+        animation="property: rotation; to: 0 360 0; loop: true; dur: 30000; easing: linear"
+      >
       </a-sphere>
 
+      <!-- Orbit Lines -->
+      <a-entity id="orbit-lines" position="0 0 0">
+        <!-- Mercury Orbit Line -->
+        <a-ring
+          radius-inner="11.95"
+          radius-outer="12.05"
+          rotation="-90 0 0"
+          material="color: #ffffff; opacity: 0.15; side: double"
+        ></a-ring>
+        <!-- Venus Orbit Line -->
+        <a-ring
+          radius-inner="15.95"
+          radius-outer="16.05"
+          rotation="-90 0 0"
+          material="color: #ffffff; opacity: 0.15; side: double"
+        ></a-ring>
+        <!-- Earth Orbit Line -->
+        <a-ring
+          radius-inner="20.95"
+          radius-outer="21.05"
+          rotation="-90 0 0"
+          material="color: #ffffff; opacity: 0.15; side: double"
+        ></a-ring>
+        <!-- Mars Orbit Line -->
+        <a-ring
+          radius-inner="25.95"
+          radius-outer="26.05"
+          rotation="-90 0 0"
+          material="color: #ffffff; opacity: 0.15; side: double"
+        ></a-ring>
+        <!-- Jupiter Orbit Line -->
+        <a-ring
+          radius-inner="35.95"
+          radius-outer="36.05"
+          rotation="-90 0 0"
+          material="color: #ffffff; opacity: 0.15; side: double"
+        ></a-ring>
+        <!-- Saturn Orbit Line -->
+        <a-ring
+          radius-inner="47.95"
+          radius-outer="48.05"
+          rotation="-90 0 0"
+          material="color: #ffffff; opacity: 0.15; side: double"
+        ></a-ring>
+        <!-- Uranus Orbit Line -->
+        <a-ring
+          radius-inner="59.95"
+          radius-outer="60.05"
+          rotation="-90 0 0"
+          material="color: #ffffff; opacity: 0.15; side: double"
+        ></a-ring>
+        <!-- Neptune Orbit Line -->
+        <a-ring
+          radius-inner="71.95"
+          radius-outer="72.05"
+          rotation="-90 0 0"
+          material="color: #ffffff; opacity: 0.15; side: double"
+        ></a-ring>
+      </a-entity>
+
       <!-- Mercury Orbit -->
-      <a-entity id="mercury-orbit" rotation="0 0 0" animation="property: rotation; to: 0 360 0; loop: true; dur: 10000; easing: linear">
-        <a-sphere position="12 0 0" radius="0.4" src="texture/2k_mercury.jpg"></a-sphere>
+      <a-entity
+        id="mercury-orbit"
+        rotation="0 0 0"
+        animation="property: rotation; to: 0 360 0; loop: true; dur: 10000; easing: linear"
+      >
+        <a-sphere
+          position="12 0 0"
+          radius="0.4"
+          src="texture/2k_mercury.jpg"
+        ></a-sphere>
       </a-entity>
 
       <!-- Venus Orbit -->
-      <a-entity id="venus-orbit" rotation="0 45 0" animation="property: rotation; to: 0 405 0; loop: true; dur: 15000; easing: linear">
+      <a-entity
+        id="venus-orbit"
+        rotation="0 45 0"
+        animation="property: rotation; to: 0 405 0; loop: true; dur: 15000; easing: linear"
+      >
         <a-sphere
           position="16 0 0"
           radius="0.9"
-          src="texture/2k_venus_atmosphere.jpg">
+          src="texture/2k_venus_atmosphere.jpg"
+        >
         </a-sphere>
       </a-entity>
 
       <!-- Earth Orbit (with Moon) -->
-      <a-entity id="earth-orbit" rotation="0 90 0" animation="property: rotation; to: 0 450 0; loop: true; dur: 20000; easing: linear">
+      <a-entity
+        id="earth-orbit"
+        rotation="0 90 0"
+        animation="property: rotation; to: 0 450 0; loop: true; dur: 20000; easing: linear"
+      >
         <a-entity id="earth" position="21 0 0">
-          <a-sphere radius="1" src="texture/2k_earth_daymap.jpg" animation="property: rotation; to: 0 360 0; loop: true; dur: 5000; easing: linear">
+          <a-sphere
+            radius="1"
+            src="texture/2k_earth_daymap.jpg"
+            animation="property: rotation; to: 0 360 0; loop: true; dur: 5000; easing: linear"
+          >
           </a-sphere>
 
           <!-- Moon orbiting Earth -->
-          <a-entity id="moon-orbit" rotation="0 0 0" animation="property: rotation; to: 0 360 0; loop: true; dur: 4000; easing: linear">
+          <a-entity
+            id="moon-orbit"
+            rotation="0 0 0"
+            animation="property: rotation; to: 0 360 0; loop: true; dur: 4000; easing: linear"
+          >
             <a-sphere position="2 0 0" radius="0.27" src="texture/2k_moon.jpg">
             </a-sphere>
           </a-entity>
@@ -77,17 +160,37 @@
       </a-entity>
 
       <!-- Mars Orbit -->
-      <a-entity id="mars-orbit" rotation="0 135 0" animation="property: rotation; to: 0 495 0; loop: true; dur: 30000; easing: linear">
-        <a-sphere position="26 0 0" radius="0.5" src="texture/2k_mars.jpg"></a-sphere>
+      <a-entity
+        id="mars-orbit"
+        rotation="0 135 0"
+        animation="property: rotation; to: 0 495 0; loop: true; dur: 30000; easing: linear"
+      >
+        <a-sphere
+          position="26 0 0"
+          radius="0.5"
+          src="texture/2k_mars.jpg"
+        ></a-sphere>
       </a-entity>
 
       <!-- Jupiter Orbit -->
-      <a-entity id="jupiter-orbit" rotation="0 180 0" animation="property: rotation; to: 0 540 0; loop: true; dur: 50000; easing: linear">
-        <a-sphere position="36 0 0" radius="2.5" src="texture/2k_jupiter.jpg"></a-sphere>
+      <a-entity
+        id="jupiter-orbit"
+        rotation="0 180 0"
+        animation="property: rotation; to: 0 540 0; loop: true; dur: 50000; easing: linear"
+      >
+        <a-sphere
+          position="36 0 0"
+          radius="2.5"
+          src="texture/2k_jupiter.jpg"
+        ></a-sphere>
       </a-entity>
 
       <!-- Saturn Orbit (with Rings) -->
-      <a-entity id="saturn-orbit" rotation="0 225 0" animation="property: rotation; to: 0 585 0; loop: true; dur: 60000; easing: linear">
+      <a-entity
+        id="saturn-orbit"
+        rotation="0 225 0"
+        animation="property: rotation; to: 0 585 0; loop: true; dur: 60000; easing: linear"
+      >
         <a-entity position="48 0 0">
           <a-sphere radius="2.2" src="texture/2k_saturn.jpg"> </a-sphere>
           <!-- Saturn Rings -->
@@ -96,19 +199,36 @@
             radius-outer="4.3"
             rotation="-90 0 0"
             src="texture/2k_saturn_ring_alpha.png"
-            material="transparent: true; opacity: 0.8; side: double">
+            material="transparent: true; opacity: 0.8; side: double"
+          >
           </a-ring>
         </a-entity>
       </a-entity>
 
       <!-- Uranus Orbit -->
-      <a-entity id="uranus-orbit" rotation="0 270 0" animation="property: rotation; to: 0 630 0; loop: true; dur: 70000; easing: linear">
-        <a-sphere position="60 0 0" radius="1.8" src="texture/2k_uranus.jpg"></a-sphere>
+      <a-entity
+        id="uranus-orbit"
+        rotation="0 270 0"
+        animation="property: rotation; to: 0 630 0; loop: true; dur: 70000; easing: linear"
+      >
+        <a-sphere
+          position="60 0 0"
+          radius="1.8"
+          src="texture/2k_uranus.jpg"
+        ></a-sphere>
       </a-entity>
 
       <!-- Neptune Orbit -->
-      <a-entity id="neptune-orbit" rotation="0 315 0" animation="property: rotation; to: 0 675 0; loop: true; dur: 80000; easing: linear">
-        <a-sphere position="72 0 0" radius="1.7" src="texture/2k_neptune.jpg"></a-sphere>
+      <a-entity
+        id="neptune-orbit"
+        rotation="0 315 0"
+        animation="property: rotation; to: 0 675 0; loop: true; dur: 80000; easing: linear"
+      >
+        <a-sphere
+          position="72 0 0"
+          radius="1.7"
+          src="texture/2k_neptune.jpg"
+        ></a-sphere>
       </a-entity>
     </a-scene>
   </body>
